@@ -1,4 +1,4 @@
-from drivetrain.io.base_io import DrivetrainIOBase
+from components.drivetrain.io.base_io import DrivetrainIOBase
 
 from wpilib.simulation import DifferentialDrivetrainSim
 

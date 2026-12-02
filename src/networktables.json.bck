@@ -2,7 +2,7 @@
   {
     "name": "\/Preferences\/Left Controller_kP",
     "type": "double",
-    "value": 3,
+    "value": 1,
     "properties": {"persistent": true}
   },
   {
@@ -20,7 +20,7 @@
   {
     "name": "\/Preferences\/Right Controller_kP",
     "type": "double",
-    "value": 2,
+    "value": 1,
     "properties": {"persistent": true}
   },
   {

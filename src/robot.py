@@ -2,7 +2,9 @@ from wpilib import XboxController
 from magicbot import MagicRobot
 
 from components.drivetrain.drivetrain import Drivetrain
-from components.drivetrain.io import RealDrivetrainIO, SimDrivetrainIO, DrivetrainIOBase
+from components.drivetrain.io.real_io import RealDrivetrainIO
+from components.drivetrain.io.sim_io import SimDrivetrainIO
+from components.drivetrain.io.base_io import DrivetrainIOBase
 
 from components.intake.intake import Intake
 from components.intake.io import RealIntakeIO, SimIntakeIO, IntakeIOBase

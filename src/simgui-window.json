@@ -4,12 +4,12 @@
     "font": "Droid Sans",
     "fps": "120",
     "height": "981",
-    "maximized": "0",
+    "maximized": "1",
     "style": "1",
     "userScaling": "100",
-    "width": "958",
-    "xpos": "961",
-    "ypos": "38"
+    "width": "1293",
+    "xpos": "1379",
+    "ypos": "391"
   }},
   "Table": {
     "0x34AF80B8,2": {
@@ -38,7 +38,7 @@
     },
     "Alerts": {
       "Collapsed": "0",
-      "Pos": "1192,36",
+      "Pos": "930,36",
       "Size": "451,450"
     },
     "DS": {
@@ -59,7 +59,7 @@
     "Joysticks": {
       "Collapsed": "0",
       "Pos": "405,703",
-      "Size": "90,19"
+      "Size": "1224,316"
     },
     "Keyboard 0 Settings": {
       "Collapsed": "0",
@@ -84,17 +84,17 @@
     "Robot State": {
       "Collapsed": "0",
       "Pos": "6,701",
-      "Size": "88,19"
+      "Size": "143,215"
     },
     "System Joysticks": {
       "Collapsed": "0",
       "Pos": "157,703",
-      "Size": "129,19"
+      "Size": "285,342"
     },
     "Timing": {
       "Collapsed": "0",
-      "Pos": "939,493",
-      "Size": "81,19"
+      "Pos": "930,493",
+      "Size": "389,202"
     }
   }
 }

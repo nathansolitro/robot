@@ -53,6 +53,6 @@
     "buttonCount": 0,
     "povCount": 0
   }],
-  "robotJoysticks": [{"guid": "0300fa675e040000ff02000000007801"}],
+  "robotJoysticks": [{"guid": "0300c5376d04000019c2000000000000"}],
   "useEstopHotkey": true
 }
