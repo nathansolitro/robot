@@ -1,8 +1,10 @@
 from abc import ABC, abstractmethod
 
-from wpimath import Pose2d, DCMotor
+from wpimath.system.plant import DCMotor
+from wpimath.geometry import Pose2d
 
-DC_MOTOR = DCMotor.cim(1)
+
+DC_MOTOR = DCMotor.CIM(1)
 
 class DrivetrainIOBase(ABC):
     @abstractmethod

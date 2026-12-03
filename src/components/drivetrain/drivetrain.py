@@ -1,10 +1,8 @@
 from magicbot import will_reset_to
 from magicbot.magiccomponent import MagicComponent
-from wpilib import Field2d, RobotController
-from wpimath import DifferentialDriveKinematics, ChassisVelocities
+from wpilib import Field2d, RobotController, SmartDashboard
+from wpimath.kinematics import DifferentialDriveKinematics, ChassisSpeeds
 
-
-import telemetry
 from lemonlib.smart.profile import SmartProfile
 
 from components.drivetrain.io.base_io import DrivetrainIOBase
@@ -39,7 +37,7 @@ class Drivetrain(MagicComponent):
     def setup(self) -> None:
         self._field = Field2d()
         self._kinematics = DifferentialDriveKinematics(const.TRACK_WIDTH)
-        telemetry.log("Field", self._field)
+        SmartDashboard.putData("Field", self._field)
 
     def drive(self, forward_percent: float, angular_percent: float) -> None:
         self.forward_percent = forward_percent
@@ -50,18 +48,18 @@ class Drivetrain(MagicComponent):
         self.right_pid = self.right_controller.create_wpi_pid_controller()
 
     def execute(self) -> None:
-        chassis = ChassisVelocities(
+        chassis = ChassisSpeeds(
             self.forward_percent * const.MAX_FORWARD_VELOCITY,
             0.0, 
             self.angular_percent * const.MAX_TURN_VELOCITY
         )
-        velocities = self._kinematics.to_wheel_velocities(chassis)
+        velocities = self._kinematics.toWheelSpeeds(chassis)
 
-        left_voltage = self.left_pid.calculate(velocities.left / const.MAX_FORWARD_VELOCITY * RobotController.get_battery_voltage())
-        self.left_pid.set_setpoint(velocities.left)
+        left_voltage = self.left_pid.calculate(velocities.left / const.MAX_FORWARD_VELOCITY * RobotController.getBatteryVoltage())
+        self.left_pid.setSetpoint(velocities.left)
 
-        right_voltage = self.right_pid.calculate(velocities.right / const.MAX_FORWARD_VELOCITY * RobotController.get_battery_voltage())
-        self.right_pid.set_setpoint(velocities.right)
+        right_voltage = self.right_pid.calculate(velocities.right / const.MAX_FORWARD_VELOCITY * RobotController.getBatteryVoltage())
+        self.right_pid.setSetpoint(velocities.right)
 
         self.drivetrain_io.set_left_voltage(left_voltage)
         self.drivetrain_io.set_right_voltage(right_voltage)
@@ -69,8 +67,8 @@ class Drivetrain(MagicComponent):
 
         pose = self.drivetrain_io.get_pose()
         if pose is not None:
-            self._field.set_robot_pose(pose)
-            telemetry.log("Field", self._field)
-            telemetry.log("X", round(pose.x, 2))
-            telemetry.log("Y", round(pose.y, 2))
-            telemetry.log("Rot", round(pose.rotation().degrees(), 2))
+            self._field.setRobotPose(pose)
+            SmartDashboard.putData("Field", self._field)
+            SmartDashboard.putNumber("X", round(pose.x, 2))
+            SmartDashboard.putNumber("Y", round(pose.y, 2))
+            SmartDashboard.putNumber("Rot", round(pose.rotation().degrees(), 2))

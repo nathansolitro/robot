@@ -1,38 +1,50 @@
 [
   {
-    "name": "\/Preferences\/Left Controller_kP",
+    "name": "/Preferences/Left Controller_kP",
     "type": "double",
-    "value": 3,
-    "properties": {"persistent": true}
+    "value": 1.0,
+    "properties": {
+      "persistent": true
+    }
   },
   {
-    "name": "\/Preferences\/Left Controller_kI",
+    "name": "/Preferences/Left Controller_kI",
     "type": "double",
-    "value": 0,
-    "properties": {"persistent": true}
+    "value": 0.0,
+    "properties": {
+      "persistent": true
+    }
   },
   {
-    "name": "\/Preferences\/Left Controller_kD",
+    "name": "/Preferences/Left Controller_kD",
     "type": "double",
-    "value": 1,
-    "properties": {"persistent": true}
+    "value": 1.0,
+    "properties": {
+      "persistent": true
+    }
   },
   {
-    "name": "\/Preferences\/Right Controller_kP",
+    "name": "/Preferences/Right Controller_kP",
     "type": "double",
-    "value": 2,
-    "properties": {"persistent": true}
+    "value": 1.0,
+    "properties": {
+      "persistent": true
+    }
   },
   {
-    "name": "\/Preferences\/Right Controller_kI",
+    "name": "/Preferences/Right Controller_kI",
     "type": "double",
-    "value": 0,
-    "properties": {"persistent": true}
+    "value": 0.0,
+    "properties": {
+      "persistent": true
+    }
   },
   {
-    "name": "\/Preferences\/Right Controller_kD",
+    "name": "/Preferences/Right Controller_kD",
     "type": "double",
-    "value": 1,
-    "properties": {"persistent": true}
+    "value": 1.0,
+    "properties": {
+      "persistent": true
+    }
   }
 ]

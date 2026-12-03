@@ -1,21 +1,63 @@
 {
-  "Alerts": {"visible": true},
-  "HALProvider": {"Other Devices": {"window": {"visible": false}}},
-  "NTProvider": {
-    "types": {
-      "\/DriverStation": "DriverStation",
-      "\/Telemetry\/Field": "Field2d",
-      "\/Tunables\/Autonomous Mode": "Selectable"
-    },
-    "windows": {"\/Telemetry\/Field": {"window": {"visible": true}}}
-  },
-  "NetworkTables": {
-    "Persistent Values": {"open": false},
-    "Retained Values": {"open": false}
-  },
-  "NetworkTables Info": {
-    "Connections": {"open": true},
+  "Alerts": {
     "visible": true
   },
-  "NetworkTables View": {"visible": false}
+  "HALProvider": {
+    "Other Devices": {
+      "window": {
+        "visible": false
+      }
+    }
+  },
+  "NTProvider": {
+    "types": {
+      "/DriverStation": "DriverStation",
+      "/FMSInfo": "FMSInfo",
+      "/SmartDashboard/Autonomous Mode": "String Chooser",
+      "/SmartDashboard/Field": "Field2d",
+      "/Telemetry/Field": "Field2d",
+      "/Tunables/Autonomous Mode": "Selectable"
+    },
+    "windows": {
+      "/SmartDashboard/Field": {
+        "bottom": 1914,
+        "height": 8.069275856018066,
+        "left": 245,
+        "right": 3942,
+        "top": 118,
+        "width": 16.54119300842285,
+        "window": {
+          "visible": true
+        }
+      },
+      "/Telemetry/Field": {
+        "bottom": 1914,
+        "height": 8.069275856018066,
+        "left": 245,
+        "right": 3942,
+        "top": 118,
+        "width": 16.54119300842285,
+        "window": {
+          "visible": true
+        }
+      }
+    }
+  },
+  "NetworkTables": {
+    "Persistent Values": {
+      "open": false
+    },
+    "Retained Values": {
+      "open": false
+    }
+  },
+  "NetworkTables Info": {
+    "Connections": {
+      "open": true
+    },
+    "visible": true
+  },
+  "NetworkTables View": {
+    "visible": false
+  }
 }
